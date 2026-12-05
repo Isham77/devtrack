@@ -9,7 +9,7 @@ Built with Python and Django. Data is stored in two JSON files, `reporters.json`
 Needs Python 3.10 or later.
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Isham77/devtrack.git
 cd devtrack
 
 python -m venv venv
